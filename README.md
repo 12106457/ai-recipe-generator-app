@@ -46,8 +46,8 @@ README.md
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
-cd SmartIngredientRecipeGenerator
+git clone https://github.com/12106457/ai-recipe-generator-app.git
+cd ai-recipe-generator-app
 ```
 
 ### 2. Install dependencies
